@@ -2,7 +2,7 @@
 
 A collection of standalone Python mini-tools (standard library only, no external dependencies).
 
-- **Total tools:** 767
+- **Total tools:** 817
 - **Progress:** See [PROGRESS.md](PROGRESS.md) (767 / 1008 tool PRs merged)
 
 ## Tools Index
@@ -694,85 +694,135 @@ A collection of standalone Python mini-tools (standard library only, no external
 | 683 | [`conv-vol-pt-to-cl`](tools/conv-vol-pt-to-cl/) | Convert volume from pt to cl. |
 | 684 | [`conv-vol-pt-to-cup`](tools/conv-vol-pt-to-cup/) | Convert volume from pt to cup. |
 | 685 | [`conv-vol-pt-to-floz`](tools/conv-vol-pt-to-floz/) | Convert volume from pt to floz. |
-| 686 | [`countdown-timer`](tools/countdown-timer/) | Simple terminal countdown timer in seconds. |
-| 687 | [`csv-stats`](tools/csv-stats/) | Show row/column count and missing-value statistics for a CSV file. |
-| 688 | [`csv-to-json`](tools/csv-to-json/) | Convert a CSV file or stdin into formatted JSON. |
-| 689 | [`data-size-converter`](tools/data-size-converter/) | Convert digital storage units (B, KB, MB, GB, TB, KiB, MiB, GiB, TiB). |
-| 690 | [`days-between`](tools/days-between/) | Calculate exact days, weeks, and business days between two ISO dates. |
-| 691 | [`dice-roller`](tools/dice-roller/) | Roll tabletop RPG dice using standard NdM+K notation. |
-| 692 | [`distance-2d-3d`](tools/distance-2d-3d/) | Compute Euclidean distance between two 2D or 3D points. |
-| 693 | [`dnd-stat-roller`](tools/dnd-stat-roller/) | Roll a set of 6 D&D 5e ability scores using 4d6 drop lowest. |
-| 694 | [`duration-formatter`](tools/duration-formatter/) | Convert seconds into human-readable duration (d, h, m, s). |
-| 695 | [`energy-converter`](tools/energy-converter/) | Convert energy between J, kJ, cal, kcal, Wh, and kWh. |
-| 696 | [`env-parser`](tools/env-parser/) | Parse a .env file and output key-value pairs as JSON. |
-| 697 | [`factorial-comb-perm`](tools/factorial-comb-perm/) | Compute factorial, combinations nCr, and permutations nPr. |
-| 698 | [`fantasy-name-gen`](tools/fantasy-name-gen/) | Generate random fantasy character names for RPG campaigns. |
-| 699 | [`fibonacci-cli`](tools/fibonacci-cli/) | Generate Fibonacci numbers or get the Nth Fibonacci term. |
-| 700 | [`file-tree-printer`](tools/file-tree-printer/) | Print a clean ASCII directory tree up to a specified depth. |
-| 701 | [`fraction-reducer`](tools/fraction-reducer/) | Simplify a fraction or perform exact rational arithmetic. |
-| 702 | [`gcd-lcm`](tools/gcd-lcm/) | Calculate GCD and LCM for two or more integers. |
-| 703 | [`hangman-cli`](tools/hangman-cli/) | Classic terminal Hangman word guessing game. |
-| 704 | [`hash-tool`](tools/hash-tool/) | Compute MD5, SHA-1, SHA-256, or SHA-512 hash of text or a file. |
-| 705 | [`hex-encoder`](tools/hex-encoder/) | Encode UTF-8 text to hexadecimal or decode hex back to text. |
-| 706 | [`html-escaper`](tools/html-escaper/) | Escape or unescape HTML entities in text. |
-| 707 | [`http-status-lookup`](tools/http-status-lookup/) | Look up standard HTTP status codes and their meanings. |
-| 708 | [`ini-to-json`](tools/ini-to-json/) | Convert an INI config file into JSON. |
-| 709 | [`initiative-tracker`](tools/initiative-tracker/) | Sort RPG combatants by rolled or provided initiative values. |
-| 710 | [`ip-info-calc`](tools/ip-info-calc/) | Inspect an IPv4 CIDR network (network, broadcast, netmask, host count). |
-| 711 | [`json-flattener`](tools/json-flattener/) | Flatten nested JSON objects into dot-separated keys. |
-| 712 | [`json-pretty`](tools/json-pretty/) | Pretty-print, validate, or minify JSON from a file or stdin. |
-| 713 | [`json-to-csv`](tools/json-to-csv/) | Convert a JSON array of objects to CSV output. |
-| 714 | [`jwt-decoder`](tools/jwt-decoder/) | Decode header and payload of a JWT token without verifying signature. |
-| 715 | [`leap-year-check`](tools/leap-year-check/) | Check whether one or more years are leap years. |
-| 716 | [`length-converter`](tools/length-converter/) | Convert lengths between mm, cm, m, km, in, ft, yd, and mi. |
-| 717 | [`line-sorter`](tools/line-sorter/) | Sort lines alphabetically, numerically, by length, or randomly. |
-| 718 | [`linear-regression`](tools/linear-regression/) | Fit simple linear regression (y = mx + b) from x,y pairs. |
-| 719 | [`loan-emi-calc`](tools/loan-emi-calc/) | Calculate monthly loan payment (EMI), total payment, and total interest. |
-| 720 | [`loot-generator`](tools/loot-generator/) | Generate random RPG treasure chests and magical items. |
-| 721 | [`lorem-gen`](tools/lorem-gen/) | Generate placeholder Lorem Ipsum paragraphs or sentences. |
-| 722 | [`magic-8ball`](tools/magic-8ball/) | Ask a question and receive a classic Magic 8-Ball answer. |
-| 723 | [`matrix-ops`](tools/matrix-ops/) | Perform basic JSON matrix operations (add, multiply, transpose). |
-| 724 | [`md-table-gen`](tools/md-table-gen/) | Convert CSV input into a formatted Markdown table. |
-| 725 | [`md-toc-gen`](tools/md-toc-gen/) | Generate a Markdown Table of Contents from heading lines. |
-| 726 | [`morse-translator`](tools/morse-translator/) | Encode text to Morse code or decode Morse code back to text. |
-| 727 | [`number-guess-game`](tools/number-guess-game/) | Interactive terminal number guessing game with difficulty levels. |
-| 728 | [`ohms-law`](tools/ohms-law/) | Calculate voltage, current, resistance, and power using Ohm's Law. |
-| 729 | [`palindrome-checker`](tools/palindrome-checker/) | Check if a word or sentence is a palindrome (ignoring punctuation and case). |
-| 730 | [`pangram-checker`](tools/pangram-checker/) | Check if a sentence contains every letter of the English alphabet. |
-| 731 | [`password-gen`](tools/password-gen/) | Generate cryptographically strong random passwords. |
-| 732 | [`pomodoro-plan`](tools/pomodoro-plan/) | Print a formatted Pomodoro focus/break schedule. |
-| 733 | [`pressure-converter`](tools/pressure-converter/) | Convert pressure between Pa, kPa, bar, psi, and atm. |
-| 734 | [`prime-checker`](tools/prime-checker/) | Check if an integer is prime and optionally list primes up to N. |
-| 735 | [`prime-factors`](tools/prime-factors/) | Compute the prime factorization of a positive integer. |
-| 736 | [`quadratic-solver`](tools/quadratic-solver/) | Solve quadratic equations ax^2 + bx + c = 0 (real and complex roots). |
-| 737 | [`query-string-parser`](tools/query-string-parser/) | Parse URL query strings into formatted JSON. |
-| 738 | [`random-picker`](tools/random-picker/) | Randomly pick one or more items from command-line arguments or stdin. |
-| 739 | [`regex-tester`](tools/regex-tester/) | Test a regular expression pattern against text or stdin. |
-| 740 | [`roman-numerals`](tools/roman-numerals/) | Convert integers to Roman numerals and vice versa. |
-| 741 | [`rot13-cipher`](tools/rot13-cipher/) | Encode or decode text using the ROT13 substitution cipher. |
-| 742 | [`rps-game`](tools/rps-game/) | Play Rock-Paper-Scissors against the computer. |
-| 743 | [`semver-bump`](tools/semver-bump/) | Bump a semantic version string (major, minor, or patch). |
-| 744 | [`slugify-text`](tools/slugify-text/) | Convert arbitrary text into a URL-friendly slug. |
-| 745 | [`speed-converter`](tools/speed-converter/) | Convert speeds between m/s, km/h, mph, and knots. |
-| 746 | [`stats-summary`](tools/stats-summary/) | Compute count, min, max, mean, median, and stdev for numeric inputs. |
-| 747 | [`story-prompt-gen`](tools/story-prompt-gen/) | Generate random creative writing or RPG plot prompts. |
-| 748 | [`tab-space-converter`](tools/tab-space-converter/) | Convert tabs to spaces or spaces to tabs in text. |
-| 749 | [`tarot-drawer`](tools/tarot-drawer/) | Draw 1 or 3 Major Arcana tarot cards with upright/reversed meanings. |
-| 750 | [`temp-converter`](tools/temp-converter/) | Convert temperatures between Celsius, Fahrenheit, and Kelvin. |
-| 751 | [`text-deduper`](tools/text-deduper/) | Remove duplicate lines from a file or stdin while preserving order. |
-| 752 | [`text-diff-cli`](tools/text-diff-cli/) | Display a unified diff between two text files. |
-| 753 | [`text-reverser`](tools/text-reverser/) | Reverse text by characters, words, or lines. |
-| 754 | [`text-wrapper`](tools/text-wrapper/) | Wrap paragraphs to a specified maximum column width. |
-| 755 | [`tictactoe-cli`](tools/tictactoe-cli/) | Interactive 2-player Tic-Tac-Toe game in the terminal. |
-| 756 | [`timestamp-converter`](tools/timestamp-converter/) | Convert between Unix epoch timestamps and ISO 8601 UTC strings. |
-| 757 | [`timezone-offset`](tools/timezone-offset/) | Convert a UTC HH:MM time to another UTC hour offset. |
-| 758 | [`tip-splitter`](tools/tip-splitter/) | Split a restaurant bill with tip percentage among people. |
-| 759 | [`token-gen`](tools/token-gen/) | Generate URL-safe or hex random tokens using secrets. |
-| 760 | [`triangle-solver`](tools/triangle-solver/) | Compute triangle area, perimeter, and angles from three side lengths. |
-| 761 | [`url-encoder`](tools/url-encoder/) | URL-encode or URL-decode strings using urllib.parse. |
-| 762 | [`uuid-gen`](tools/uuid-gen/) | Generate one or more UUIDv4 identifiers. |
-| 763 | [`volume-converter`](tools/volume-converter/) | Convert liquid volume between ml, l, tsp, tbsp, cup, and gal. |
-| 764 | [`vowel-consonant-count`](tools/vowel-consonant-count/) | Count vowels, consonants, digits, and punctuation in text. |
-| 765 | [`weight-converter`](tools/weight-converter/) | Convert weights between mg, g, kg, t, oz, and lb. |
-| 766 | [`word-counter`](tools/word-counter/) | Count lines, words, characters, and reading time of text or files. |
-| 767 | [`word-frequency`](tools/word-frequency/) | Show the most frequent words in text or a file. |
+| 686 | [`conv-vol-pt-to-gal`](tools/conv-vol-pt-to-gal/) | Standalone Python mini-tool |
+| 687 | [`conv-vol-pt-to-l`](tools/conv-vol-pt-to-l/) | Standalone Python mini-tool |
+| 688 | [`conv-vol-pt-to-m3`](tools/conv-vol-pt-to-m3/) | Standalone Python mini-tool |
+| 689 | [`conv-vol-pt-to-ml`](tools/conv-vol-pt-to-ml/) | Standalone Python mini-tool |
+| 690 | [`conv-vol-pt-to-qt`](tools/conv-vol-pt-to-qt/) | Standalone Python mini-tool |
+| 691 | [`conv-vol-qt-to-cl`](tools/conv-vol-qt-to-cl/) | Standalone Python mini-tool |
+| 692 | [`conv-vol-qt-to-cup`](tools/conv-vol-qt-to-cup/) | Standalone Python mini-tool |
+| 693 | [`conv-vol-qt-to-floz`](tools/conv-vol-qt-to-floz/) | Standalone Python mini-tool |
+| 694 | [`conv-vol-qt-to-gal`](tools/conv-vol-qt-to-gal/) | Standalone Python mini-tool |
+| 695 | [`conv-vol-qt-to-l`](tools/conv-vol-qt-to-l/) | Standalone Python mini-tool |
+| 696 | [`conv-vol-qt-to-m3`](tools/conv-vol-qt-to-m3/) | Standalone Python mini-tool |
+| 697 | [`conv-vol-qt-to-ml`](tools/conv-vol-qt-to-ml/) | Standalone Python mini-tool |
+| 698 | [`conv-vol-qt-to-pt`](tools/conv-vol-qt-to-pt/) | Standalone Python mini-tool |
+| 699 | [`countdown-timer`](tools/countdown-timer/) | Simple terminal countdown timer in seconds. |
+| 700 | [`csv-stats`](tools/csv-stats/) | Show row/column count and missing-value statistics for a CSV file. |
+| 701 | [`csv-to-json`](tools/csv-to-json/) | Convert a CSV file or stdin into formatted JSON. |
+| 702 | [`cube-calc`](tools/cube-calc/) | Standalone Python mini-tool |
+| 703 | [`cuboid-calc`](tools/cuboid-calc/) | Standalone Python mini-tool |
+| 704 | [`cylinder-calc`](tools/cylinder-calc/) | Standalone Python mini-tool |
+| 705 | [`data-size-converter`](tools/data-size-converter/) | Convert digital storage units (B, KB, MB, GB, TB, KiB, MiB, GiB, TiB). |
+| 706 | [`days-between`](tools/days-between/) | Calculate exact days, weeks, and business days between two ISO dates. |
+| 707 | [`dice-roller`](tools/dice-roller/) | Roll tabletop RPG dice using standard NdM+K notation. |
+| 708 | [`digest-blake2b`](tools/digest-blake2b/) | Standalone Python mini-tool |
+| 709 | [`digest-blake2s`](tools/digest-blake2s/) | Standalone Python mini-tool |
+| 710 | [`digest-md5`](tools/digest-md5/) | Standalone Python mini-tool |
+| 711 | [`digest-sha1`](tools/digest-sha1/) | Standalone Python mini-tool |
+| 712 | [`digest-sha224`](tools/digest-sha224/) | Standalone Python mini-tool |
+| 713 | [`digest-sha256`](tools/digest-sha256/) | Standalone Python mini-tool |
+| 714 | [`digest-sha3-256`](tools/digest-sha3-256/) | Standalone Python mini-tool |
+| 715 | [`digest-sha3-512`](tools/digest-sha3-512/) | Standalone Python mini-tool |
+| 716 | [`digest-sha384`](tools/digest-sha384/) | Standalone Python mini-tool |
+| 717 | [`digest-sha512`](tools/digest-sha512/) | Standalone Python mini-tool |
+| 718 | [`distance-2d-3d`](tools/distance-2d-3d/) | Compute Euclidean distance between two 2D or 3D points. |
+| 719 | [`div-by-10-check`](tools/div-by-10-check/) | Standalone Python mini-tool |
+| 720 | [`div-by-11-check`](tools/div-by-11-check/) | Standalone Python mini-tool |
+| 721 | [`div-by-12-check`](tools/div-by-12-check/) | Standalone Python mini-tool |
+| 722 | [`div-by-13-check`](tools/div-by-13-check/) | Standalone Python mini-tool |
+| 723 | [`div-by-15-check`](tools/div-by-15-check/) | Standalone Python mini-tool |
+| 724 | [`div-by-16-check`](tools/div-by-16-check/) | Standalone Python mini-tool |
+| 725 | [`div-by-17-check`](tools/div-by-17-check/) | Standalone Python mini-tool |
+| 726 | [`div-by-19-check`](tools/div-by-19-check/) | Standalone Python mini-tool |
+| 727 | [`div-by-3-check`](tools/div-by-3-check/) | Standalone Python mini-tool |
+| 728 | [`div-by-4-check`](tools/div-by-4-check/) | Standalone Python mini-tool |
+| 729 | [`div-by-5-check`](tools/div-by-5-check/) | Standalone Python mini-tool |
+| 730 | [`div-by-6-check`](tools/div-by-6-check/) | Standalone Python mini-tool |
+| 731 | [`div-by-7-check`](tools/div-by-7-check/) | Standalone Python mini-tool |
+| 732 | [`div-by-8-check`](tools/div-by-8-check/) | Standalone Python mini-tool |
+| 733 | [`div-by-9-check`](tools/div-by-9-check/) | Standalone Python mini-tool |
+| 734 | [`dnd-stat-roller`](tools/dnd-stat-roller/) | Roll a set of 6 D&D 5e ability scores using 4d6 drop lowest. |
+| 735 | [`duration-formatter`](tools/duration-formatter/) | Convert seconds into human-readable duration (d, h, m, s). |
+| 736 | [`ellipse-area-calc`](tools/ellipse-area-calc/) | Standalone Python mini-tool |
+| 737 | [`energy-converter`](tools/energy-converter/) | Convert energy between J, kJ, cal, kcal, Wh, and kWh. |
+| 738 | [`env-parser`](tools/env-parser/) | Parse a .env file and output key-value pairs as JSON. |
+| 739 | [`extract-emails`](tools/extract-emails/) | Standalone Python mini-tool |
+| 740 | [`extract-floats`](tools/extract-floats/) | Standalone Python mini-tool |
+| 741 | [`extract-hashtags`](tools/extract-hashtags/) | Standalone Python mini-tool |
+| 742 | [`extract-hex-colors`](tools/extract-hex-colors/) | Standalone Python mini-tool |
+| 743 | [`extract-integers`](tools/extract-integers/) | Standalone Python mini-tool |
+| 744 | [`extract-ipv4`](tools/extract-ipv4/) | Standalone Python mini-tool |
+| 745 | [`extract-iso-dates`](tools/extract-iso-dates/) | Standalone Python mini-tool |
+| 746 | [`extract-mentions`](tools/extract-mentions/) | Standalone Python mini-tool |
+| 747 | [`factorial-comb-perm`](tools/factorial-comb-perm/) | Compute factorial, combinations nCr, and permutations nPr. |
+| 748 | [`fantasy-name-gen`](tools/fantasy-name-gen/) | Generate random fantasy character names for RPG campaigns. |
+| 749 | [`fibonacci-cli`](tools/fibonacci-cli/) | Generate Fibonacci numbers or get the Nth Fibonacci term. |
+| 750 | [`file-tree-printer`](tools/file-tree-printer/) | Print a clean ASCII directory tree up to a specified depth. |
+| 751 | [`fraction-reducer`](tools/fraction-reducer/) | Simplify a fraction or perform exact rational arithmetic. |
+| 752 | [`gcd-lcm`](tools/gcd-lcm/) | Calculate GCD and LCM for two or more integers. |
+| 753 | [`hangman-cli`](tools/hangman-cli/) | Classic terminal Hangman word guessing game. |
+| 754 | [`hash-tool`](tools/hash-tool/) | Compute MD5, SHA-1, SHA-256, or SHA-512 hash of text or a file. |
+| 755 | [`hex-encoder`](tools/hex-encoder/) | Encode UTF-8 text to hexadecimal or decode hex back to text. |
+| 756 | [`html-escaper`](tools/html-escaper/) | Escape or unescape HTML entities in text. |
+| 757 | [`http-status-lookup`](tools/http-status-lookup/) | Look up standard HTTP status codes and their meanings. |
+| 758 | [`ini-to-json`](tools/ini-to-json/) | Convert an INI config file into JSON. |
+| 759 | [`initiative-tracker`](tools/initiative-tracker/) | Sort RPG combatants by rolled or provided initiative values. |
+| 760 | [`ip-info-calc`](tools/ip-info-calc/) | Inspect an IPv4 CIDR network (network, broadcast, netmask, host count). |
+| 761 | [`json-flattener`](tools/json-flattener/) | Flatten nested JSON objects into dot-separated keys. |
+| 762 | [`json-pretty`](tools/json-pretty/) | Pretty-print, validate, or minify JSON from a file or stdin. |
+| 763 | [`json-to-csv`](tools/json-to-csv/) | Convert a JSON array of objects to CSV output. |
+| 764 | [`jwt-decoder`](tools/jwt-decoder/) | Decode header and payload of a JWT token without verifying signature. |
+| 765 | [`leap-year-check`](tools/leap-year-check/) | Check whether one or more years are leap years. |
+| 766 | [`length-converter`](tools/length-converter/) | Convert lengths between mm, cm, m, km, in, ft, yd, and mi. |
+| 767 | [`line-sorter`](tools/line-sorter/) | Sort lines alphabetically, numerically, by length, or randomly. |
+| 768 | [`linear-regression`](tools/linear-regression/) | Fit simple linear regression (y = mx + b) from x,y pairs. |
+| 769 | [`loan-emi-calc`](tools/loan-emi-calc/) | Calculate monthly loan payment (EMI), total payment, and total interest. |
+| 770 | [`loot-generator`](tools/loot-generator/) | Generate random RPG treasure chests and magical items. |
+| 771 | [`lorem-gen`](tools/lorem-gen/) | Generate placeholder Lorem Ipsum paragraphs or sentences. |
+| 772 | [`magic-8ball`](tools/magic-8ball/) | Ask a question and receive a classic Magic 8-Ball answer. |
+| 773 | [`matrix-ops`](tools/matrix-ops/) | Perform basic JSON matrix operations (add, multiply, transpose). |
+| 774 | [`md-table-gen`](tools/md-table-gen/) | Convert CSV input into a formatted Markdown table. |
+| 775 | [`md-toc-gen`](tools/md-toc-gen/) | Generate a Markdown Table of Contents from heading lines. |
+| 776 | [`morse-translator`](tools/morse-translator/) | Encode text to Morse code or decode Morse code back to text. |
+| 777 | [`number-guess-game`](tools/number-guess-game/) | Interactive terminal number guessing game with difficulty levels. |
+| 778 | [`ohms-law`](tools/ohms-law/) | Calculate voltage, current, resistance, and power using Ohm's Law. |
+| 779 | [`palindrome-checker`](tools/palindrome-checker/) | Check if a word or sentence is a palindrome (ignoring punctuation and case). |
+| 780 | [`pangram-checker`](tools/pangram-checker/) | Check if a sentence contains every letter of the English alphabet. |
+| 781 | [`password-gen`](tools/password-gen/) | Generate cryptographically strong random passwords. |
+| 782 | [`pomodoro-plan`](tools/pomodoro-plan/) | Print a formatted Pomodoro focus/break schedule. |
+| 783 | [`pressure-converter`](tools/pressure-converter/) | Convert pressure between Pa, kPa, bar, psi, and atm. |
+| 784 | [`prime-checker`](tools/prime-checker/) | Check if an integer is prime and optionally list primes up to N. |
+| 785 | [`prime-factors`](tools/prime-factors/) | Compute the prime factorization of a positive integer. |
+| 786 | [`quadratic-solver`](tools/quadratic-solver/) | Solve quadratic equations ax^2 + bx + c = 0 (real and complex roots). |
+| 787 | [`query-string-parser`](tools/query-string-parser/) | Parse URL query strings into formatted JSON. |
+| 788 | [`random-picker`](tools/random-picker/) | Randomly pick one or more items from command-line arguments or stdin. |
+| 789 | [`regex-tester`](tools/regex-tester/) | Test a regular expression pattern against text or stdin. |
+| 790 | [`roman-numerals`](tools/roman-numerals/) | Convert integers to Roman numerals and vice versa. |
+| 791 | [`rot13-cipher`](tools/rot13-cipher/) | Encode or decode text using the ROT13 substitution cipher. |
+| 792 | [`rps-game`](tools/rps-game/) | Play Rock-Paper-Scissors against the computer. |
+| 793 | [`semver-bump`](tools/semver-bump/) | Bump a semantic version string (major, minor, or patch). |
+| 794 | [`slugify-text`](tools/slugify-text/) | Convert arbitrary text into a URL-friendly slug. |
+| 795 | [`speed-converter`](tools/speed-converter/) | Convert speeds between m/s, km/h, mph, and knots. |
+| 796 | [`stats-summary`](tools/stats-summary/) | Compute count, min, max, mean, median, and stdev for numeric inputs. |
+| 797 | [`story-prompt-gen`](tools/story-prompt-gen/) | Generate random creative writing or RPG plot prompts. |
+| 798 | [`tab-space-converter`](tools/tab-space-converter/) | Convert tabs to spaces or spaces to tabs in text. |
+| 799 | [`tarot-drawer`](tools/tarot-drawer/) | Draw 1 or 3 Major Arcana tarot cards with upright/reversed meanings. |
+| 800 | [`temp-converter`](tools/temp-converter/) | Convert temperatures between Celsius, Fahrenheit, and Kelvin. |
+| 801 | [`text-deduper`](tools/text-deduper/) | Remove duplicate lines from a file or stdin while preserving order. |
+| 802 | [`text-diff-cli`](tools/text-diff-cli/) | Display a unified diff between two text files. |
+| 803 | [`text-reverser`](tools/text-reverser/) | Reverse text by characters, words, or lines. |
+| 804 | [`text-wrapper`](tools/text-wrapper/) | Wrap paragraphs to a specified maximum column width. |
+| 805 | [`tictactoe-cli`](tools/tictactoe-cli/) | Interactive 2-player Tic-Tac-Toe game in the terminal. |
+| 806 | [`timestamp-converter`](tools/timestamp-converter/) | Convert between Unix epoch timestamps and ISO 8601 UTC strings. |
+| 807 | [`timezone-offset`](tools/timezone-offset/) | Convert a UTC HH:MM time to another UTC hour offset. |
+| 808 | [`tip-splitter`](tools/tip-splitter/) | Split a restaurant bill with tip percentage among people. |
+| 809 | [`token-gen`](tools/token-gen/) | Generate URL-safe or hex random tokens using secrets. |
+| 810 | [`triangle-solver`](tools/triangle-solver/) | Compute triangle area, perimeter, and angles from three side lengths. |
+| 811 | [`url-encoder`](tools/url-encoder/) | URL-encode or URL-decode strings using urllib.parse. |
+| 812 | [`uuid-gen`](tools/uuid-gen/) | Generate one or more UUIDv4 identifiers. |
+| 813 | [`volume-converter`](tools/volume-converter/) | Convert liquid volume between ml, l, tsp, tbsp, cup, and gal. |
+| 814 | [`vowel-consonant-count`](tools/vowel-consonant-count/) | Count vowels, consonants, digits, and punctuation in text. |
+| 815 | [`weight-converter`](tools/weight-converter/) | Convert weights between mg, g, kg, t, oz, and lb. |
+| 816 | [`word-counter`](tools/word-counter/) | Count lines, words, characters, and reading time of text or files. |
+| 817 | [`word-frequency`](tools/word-frequency/) | Show the most frequent words in text or a file. |
