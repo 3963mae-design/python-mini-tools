@@ -1,8 +1,8 @@
 # Progress Tracker
 
-- **Updated:** 2026-12-24 07:30:53 UTC
-- **Total Tool PRs Merged:** 100 / 1008
-- **Latest Tool PR:** https://github.com/3963mae-design/python-mini-tools/pull/102
+- **Updated:** 2026-12-24 07:39:50 UTC
+- **Total Tool PRs Merged:** 150 / 1008
+- **Latest Tool PR:** https://github.com/3963mae-design/python-mini-tools/pull/153
 
 ## Completed Tools
 
@@ -106,3 +106,53 @@
 98. `volume-converter`
 99. `vowel-consonant-count`
 100. `word-frequency`
+101. `a85-decode`
+102. `a85-encode`
+103. `annulus-calc`
+104. `ascii-char-code`
+105. `atbash-cipher`
+106. `b16-decode`
+107. `b16-encode`
+108. `b32-decode`
+109. `b32-encode`
+110. `b64url-decode`
+111. `b64url-encode`
+112. `b85-decode`
+113. `b85-encode`
+114. `band-name-gen`
+115. `bin-decode`
+116. `bin-encode`
+117. `bitwise-and`
+118. `bitwise-lshift`
+119. `bitwise-or`
+120. `bitwise-rshift`
+121. `bitwise-xor`
+122. `circle-calc`
+123. `code-to-char`
+124. `cone-calc`
+125. `conv-angle-arcmin-to-arcsec`
+126. `conv-angle-arcmin-to-deg`
+127. `conv-angle-arcmin-to-grad`
+128. `conv-angle-arcmin-to-rad`
+129. `conv-angle-arcmin-to-turn`
+130. `conv-angle-arcsec-to-arcmin`
+131. `conv-angle-arcsec-to-deg`
+132. `conv-angle-arcsec-to-grad`
+133. `conv-angle-arcsec-to-rad`
+134. `conv-angle-arcsec-to-turn`
+135. `conv-angle-deg-to-arcmin`
+136. `conv-angle-deg-to-arcsec`
+137. `conv-angle-deg-to-grad`
+138. `conv-angle-deg-to-rad`
+139. `conv-angle-deg-to-turn`
+140. `conv-angle-grad-to-arcmin`
+141. `conv-angle-grad-to-arcsec`
+142. `conv-angle-grad-to-deg`
+143. `conv-angle-grad-to-rad`
+144. `conv-angle-grad-to-turn`
+145. `conv-angle-rad-to-arcmin`
+146. `conv-angle-rad-to-arcsec`
+147. `conv-angle-rad-to-deg`
+148. `conv-angle-rad-to-grad`
+149. `conv-angle-rad-to-turn`
+150. `conv-angle-turn-to-arcmin`
