@@ -2,8 +2,8 @@
 
 A collection of standalone Python mini-tools (standard library only, no external dependencies).
 
-- **Total tools:** 267
-- **Progress:** See [PROGRESS.md](PROGRESS.md) (266 / 1008 tool PRs merged)
+- **Total tools:** 517
+- **Progress:** See [PROGRESS.md](PROGRESS.md) (517 / 1008 tool PRs merged)
 
 ## Tools Index
 
@@ -162,7 +162,7 @@ A collection of standalone Python mini-tools (standard library only, no external
 | 151 | [`conv-data-gib-to-tb`](tools/conv-data-gib-to-tb/) | Convert data size from gib to tb. |
 | 152 | [`conv-data-gib-to-tib`](tools/conv-data-gib-to-tib/) | Convert data size from gib to tib. |
 | 153 | [`conv-data-kb-to-b`](tools/conv-data-kb-to-b/) | Convert data size from kb to b. |
-| 154 | [`conv-data-kb-to-gb`](tools/conv-data-kb-to-gb/) | Standalone Python mini-tool |
+| 154 | [`conv-data-kb-to-gb`](tools/conv-data-kb-to-gb/) | Convert data size from kb to gb. |
 | 155 | [`conv-data-kb-to-gib`](tools/conv-data-kb-to-gib/) | Convert data size from kb to gib. |
 | 156 | [`conv-data-kb-to-kib`](tools/conv-data-kb-to-kib/) | Convert data size from kb to kib. |
 | 157 | [`conv-data-kb-to-mb`](tools/conv-data-kb-to-mb/) | Convert data size from kb to mb. |
@@ -194,85 +194,335 @@ A collection of standalone Python mini-tools (standard library only, no external
 | 183 | [`conv-data-mib-to-tb`](tools/conv-data-mib-to-tb/) | Convert data size from mib to tb. |
 | 184 | [`conv-data-mib-to-tib`](tools/conv-data-mib-to-tib/) | Convert data size from mib to tib. |
 | 185 | [`conv-data-tb-to-b`](tools/conv-data-tb-to-b/) | Convert data size from tb to b. |
-| 186 | [`countdown-timer`](tools/countdown-timer/) | Simple terminal countdown timer in seconds. |
-| 187 | [`csv-stats`](tools/csv-stats/) | Show row/column count and missing-value statistics for a CSV file. |
-| 188 | [`csv-to-json`](tools/csv-to-json/) | Convert a CSV file or stdin into formatted JSON. |
-| 189 | [`data-size-converter`](tools/data-size-converter/) | Convert digital storage units (B, KB, MB, GB, TB, KiB, MiB, GiB, TiB). |
-| 190 | [`days-between`](tools/days-between/) | Calculate exact days, weeks, and business days between two ISO dates. |
-| 191 | [`dice-roller`](tools/dice-roller/) | Roll tabletop RPG dice using standard NdM+K notation. |
-| 192 | [`distance-2d-3d`](tools/distance-2d-3d/) | Compute Euclidean distance between two 2D or 3D points. |
-| 193 | [`dnd-stat-roller`](tools/dnd-stat-roller/) | Roll a set of 6 D&D 5e ability scores using 4d6 drop lowest. |
-| 194 | [`duration-formatter`](tools/duration-formatter/) | Convert seconds into human-readable duration (d, h, m, s). |
-| 195 | [`energy-converter`](tools/energy-converter/) | Convert energy between J, kJ, cal, kcal, Wh, and kWh. |
-| 196 | [`env-parser`](tools/env-parser/) | Parse a .env file and output key-value pairs as JSON. |
-| 197 | [`factorial-comb-perm`](tools/factorial-comb-perm/) | Compute factorial, combinations nCr, and permutations nPr. |
-| 198 | [`fantasy-name-gen`](tools/fantasy-name-gen/) | Generate random fantasy character names for RPG campaigns. |
-| 199 | [`fibonacci-cli`](tools/fibonacci-cli/) | Generate Fibonacci numbers or get the Nth Fibonacci term. |
-| 200 | [`file-tree-printer`](tools/file-tree-printer/) | Print a clean ASCII directory tree up to a specified depth. |
-| 201 | [`fraction-reducer`](tools/fraction-reducer/) | Simplify a fraction or perform exact rational arithmetic. |
-| 202 | [`gcd-lcm`](tools/gcd-lcm/) | Calculate GCD and LCM for two or more integers. |
-| 203 | [`hangman-cli`](tools/hangman-cli/) | Classic terminal Hangman word guessing game. |
-| 204 | [`hash-tool`](tools/hash-tool/) | Compute MD5, SHA-1, SHA-256, or SHA-512 hash of text or a file. |
-| 205 | [`hex-encoder`](tools/hex-encoder/) | Encode UTF-8 text to hexadecimal or decode hex back to text. |
-| 206 | [`html-escaper`](tools/html-escaper/) | Escape or unescape HTML entities in text. |
-| 207 | [`http-status-lookup`](tools/http-status-lookup/) | Look up standard HTTP status codes and their meanings. |
-| 208 | [`ini-to-json`](tools/ini-to-json/) | Convert an INI config file into JSON. |
-| 209 | [`initiative-tracker`](tools/initiative-tracker/) | Sort RPG combatants by rolled or provided initiative values. |
-| 210 | [`ip-info-calc`](tools/ip-info-calc/) | Inspect an IPv4 CIDR network (network, broadcast, netmask, host count). |
-| 211 | [`json-flattener`](tools/json-flattener/) | Flatten nested JSON objects into dot-separated keys. |
-| 212 | [`json-pretty`](tools/json-pretty/) | Pretty-print, validate, or minify JSON from a file or stdin. |
-| 213 | [`json-to-csv`](tools/json-to-csv/) | Convert a JSON array of objects to CSV output. |
-| 214 | [`jwt-decoder`](tools/jwt-decoder/) | Decode header and payload of a JWT token without verifying signature. |
-| 215 | [`leap-year-check`](tools/leap-year-check/) | Check whether one or more years are leap years. |
-| 216 | [`length-converter`](tools/length-converter/) | Convert lengths between mm, cm, m, km, in, ft, yd, and mi. |
-| 217 | [`line-sorter`](tools/line-sorter/) | Sort lines alphabetically, numerically, by length, or randomly. |
-| 218 | [`linear-regression`](tools/linear-regression/) | Fit simple linear regression (y = mx + b) from x,y pairs. |
-| 219 | [`loan-emi-calc`](tools/loan-emi-calc/) | Calculate monthly loan payment (EMI), total payment, and total interest. |
-| 220 | [`loot-generator`](tools/loot-generator/) | Generate random RPG treasure chests and magical items. |
-| 221 | [`lorem-gen`](tools/lorem-gen/) | Generate placeholder Lorem Ipsum paragraphs or sentences. |
-| 222 | [`magic-8ball`](tools/magic-8ball/) | Ask a question and receive a classic Magic 8-Ball answer. |
-| 223 | [`matrix-ops`](tools/matrix-ops/) | Perform basic JSON matrix operations (add, multiply, transpose). |
-| 224 | [`md-table-gen`](tools/md-table-gen/) | Convert CSV input into a formatted Markdown table. |
-| 225 | [`md-toc-gen`](tools/md-toc-gen/) | Generate a Markdown Table of Contents from heading lines. |
-| 226 | [`morse-translator`](tools/morse-translator/) | Encode text to Morse code or decode Morse code back to text. |
-| 227 | [`number-guess-game`](tools/number-guess-game/) | Interactive terminal number guessing game with difficulty levels. |
-| 228 | [`ohms-law`](tools/ohms-law/) | Calculate voltage, current, resistance, and power using Ohm's Law. |
-| 229 | [`palindrome-checker`](tools/palindrome-checker/) | Check if a word or sentence is a palindrome (ignoring punctuation and case). |
-| 230 | [`pangram-checker`](tools/pangram-checker/) | Check if a sentence contains every letter of the English alphabet. |
-| 231 | [`password-gen`](tools/password-gen/) | Generate cryptographically strong random passwords. |
-| 232 | [`pomodoro-plan`](tools/pomodoro-plan/) | Print a formatted Pomodoro focus/break schedule. |
-| 233 | [`pressure-converter`](tools/pressure-converter/) | Convert pressure between Pa, kPa, bar, psi, and atm. |
-| 234 | [`prime-checker`](tools/prime-checker/) | Check if an integer is prime and optionally list primes up to N. |
-| 235 | [`prime-factors`](tools/prime-factors/) | Compute the prime factorization of a positive integer. |
-| 236 | [`quadratic-solver`](tools/quadratic-solver/) | Solve quadratic equations ax^2 + bx + c = 0 (real and complex roots). |
-| 237 | [`query-string-parser`](tools/query-string-parser/) | Parse URL query strings into formatted JSON. |
-| 238 | [`random-picker`](tools/random-picker/) | Randomly pick one or more items from command-line arguments or stdin. |
-| 239 | [`regex-tester`](tools/regex-tester/) | Test a regular expression pattern against text or stdin. |
-| 240 | [`roman-numerals`](tools/roman-numerals/) | Convert integers to Roman numerals and vice versa. |
-| 241 | [`rot13-cipher`](tools/rot13-cipher/) | Encode or decode text using the ROT13 substitution cipher. |
-| 242 | [`rps-game`](tools/rps-game/) | Play Rock-Paper-Scissors against the computer. |
-| 243 | [`semver-bump`](tools/semver-bump/) | Bump a semantic version string (major, minor, or patch). |
-| 244 | [`slugify-text`](tools/slugify-text/) | Convert arbitrary text into a URL-friendly slug. |
-| 245 | [`speed-converter`](tools/speed-converter/) | Convert speeds between m/s, km/h, mph, and knots. |
-| 246 | [`stats-summary`](tools/stats-summary/) | Compute count, min, max, mean, median, and stdev for numeric inputs. |
-| 247 | [`story-prompt-gen`](tools/story-prompt-gen/) | Generate random creative writing or RPG plot prompts. |
-| 248 | [`tab-space-converter`](tools/tab-space-converter/) | Convert tabs to spaces or spaces to tabs in text. |
-| 249 | [`tarot-drawer`](tools/tarot-drawer/) | Draw 1 or 3 Major Arcana tarot cards with upright/reversed meanings. |
-| 250 | [`temp-converter`](tools/temp-converter/) | Convert temperatures between Celsius, Fahrenheit, and Kelvin. |
-| 251 | [`text-deduper`](tools/text-deduper/) | Remove duplicate lines from a file or stdin while preserving order. |
-| 252 | [`text-diff-cli`](tools/text-diff-cli/) | Display a unified diff between two text files. |
-| 253 | [`text-reverser`](tools/text-reverser/) | Reverse text by characters, words, or lines. |
-| 254 | [`text-wrapper`](tools/text-wrapper/) | Wrap paragraphs to a specified maximum column width. |
-| 255 | [`tictactoe-cli`](tools/tictactoe-cli/) | Interactive 2-player Tic-Tac-Toe game in the terminal. |
-| 256 | [`timestamp-converter`](tools/timestamp-converter/) | Convert between Unix epoch timestamps and ISO 8601 UTC strings. |
-| 257 | [`timezone-offset`](tools/timezone-offset/) | Convert a UTC HH:MM time to another UTC hour offset. |
-| 258 | [`tip-splitter`](tools/tip-splitter/) | Split a restaurant bill with tip percentage among people. |
-| 259 | [`token-gen`](tools/token-gen/) | Generate URL-safe or hex random tokens using secrets. |
-| 260 | [`triangle-solver`](tools/triangle-solver/) | Compute triangle area, perimeter, and angles from three side lengths. |
-| 261 | [`url-encoder`](tools/url-encoder/) | URL-encode or URL-decode strings using urllib.parse. |
-| 262 | [`uuid-gen`](tools/uuid-gen/) | Generate one or more UUIDv4 identifiers. |
-| 263 | [`volume-converter`](tools/volume-converter/) | Convert liquid volume between ml, l, tsp, tbsp, cup, and gal. |
-| 264 | [`vowel-consonant-count`](tools/vowel-consonant-count/) | Count vowels, consonants, digits, and punctuation in text. |
-| 265 | [`weight-converter`](tools/weight-converter/) | Convert weights between mg, g, kg, t, oz, and lb. |
-| 266 | [`word-counter`](tools/word-counter/) | Count lines, words, characters, and reading time of text or files. |
-| 267 | [`word-frequency`](tools/word-frequency/) | Show the most frequent words in text or a file. |
+| 186 | [`conv-data-tb-to-gb`](tools/conv-data-tb-to-gb/) | Convert data size from tb to gb. |
+| 187 | [`conv-data-tb-to-gib`](tools/conv-data-tb-to-gib/) | Convert data size from tb to gib. |
+| 188 | [`conv-data-tb-to-kb`](tools/conv-data-tb-to-kb/) | Convert data size from tb to kb. |
+| 189 | [`conv-data-tb-to-kib`](tools/conv-data-tb-to-kib/) | Convert data size from tb to kib. |
+| 190 | [`conv-data-tb-to-mb`](tools/conv-data-tb-to-mb/) | Convert data size from tb to mb. |
+| 191 | [`conv-data-tb-to-mib`](tools/conv-data-tb-to-mib/) | Convert data size from tb to mib. |
+| 192 | [`conv-data-tb-to-tib`](tools/conv-data-tb-to-tib/) | Convert data size from tb to tib. |
+| 193 | [`conv-data-tib-to-b`](tools/conv-data-tib-to-b/) | Convert data size from tib to b. |
+| 194 | [`conv-data-tib-to-gb`](tools/conv-data-tib-to-gb/) | Convert data size from tib to gb. |
+| 195 | [`conv-data-tib-to-gib`](tools/conv-data-tib-to-gib/) | Convert data size from tib to gib. |
+| 196 | [`conv-data-tib-to-kb`](tools/conv-data-tib-to-kb/) | Convert data size from tib to kb. |
+| 197 | [`conv-data-tib-to-kib`](tools/conv-data-tib-to-kib/) | Convert data size from tib to kib. |
+| 198 | [`conv-data-tib-to-mb`](tools/conv-data-tib-to-mb/) | Convert data size from tib to mb. |
+| 199 | [`conv-data-tib-to-mib`](tools/conv-data-tib-to-mib/) | Convert data size from tib to mib. |
+| 200 | [`conv-data-tib-to-tb`](tools/conv-data-tib-to-tb/) | Convert data size from tib to tb. |
+| 201 | [`conv-dens-gcm3-to-kgl`](tools/conv-dens-gcm3-to-kgl/) | Convert density from gcm3 to kgL. |
+| 202 | [`conv-dens-gcm3-to-kgm3`](tools/conv-dens-gcm3-to-kgm3/) | Convert density from gcm3 to kgm3. |
+| 203 | [`conv-dens-gcm3-to-lbft3`](tools/conv-dens-gcm3-to-lbft3/) | Convert density from gcm3 to lbft3. |
+| 204 | [`conv-dens-gcm3-to-lbgal`](tools/conv-dens-gcm3-to-lbgal/) | Convert density from gcm3 to lbgal. |
+| 205 | [`conv-dens-kgl-to-gcm3`](tools/conv-dens-kgl-to-gcm3/) | Convert density from kgL to gcm3. |
+| 206 | [`conv-dens-kgl-to-kgm3`](tools/conv-dens-kgl-to-kgm3/) | Convert density from kgL to kgm3. |
+| 207 | [`conv-dens-kgl-to-lbft3`](tools/conv-dens-kgl-to-lbft3/) | Convert density from kgL to lbft3. |
+| 208 | [`conv-dens-kgl-to-lbgal`](tools/conv-dens-kgl-to-lbgal/) | Convert density from kgL to lbgal. |
+| 209 | [`conv-dens-kgm3-to-gcm3`](tools/conv-dens-kgm3-to-gcm3/) | Convert density from kgm3 to gcm3. |
+| 210 | [`conv-dens-kgm3-to-kgl`](tools/conv-dens-kgm3-to-kgl/) | Convert density from kgm3 to kgL. |
+| 211 | [`conv-dens-kgm3-to-lbft3`](tools/conv-dens-kgm3-to-lbft3/) | Convert density from kgm3 to lbft3. |
+| 212 | [`conv-dens-kgm3-to-lbgal`](tools/conv-dens-kgm3-to-lbgal/) | Convert density from kgm3 to lbgal. |
+| 213 | [`conv-dens-lbft3-to-gcm3`](tools/conv-dens-lbft3-to-gcm3/) | Convert density from lbft3 to gcm3. |
+| 214 | [`conv-dens-lbft3-to-kgl`](tools/conv-dens-lbft3-to-kgl/) | Convert density from lbft3 to kgL. |
+| 215 | [`conv-dens-lbft3-to-kgm3`](tools/conv-dens-lbft3-to-kgm3/) | Convert density from lbft3 to kgm3. |
+| 216 | [`conv-dens-lbft3-to-lbgal`](tools/conv-dens-lbft3-to-lbgal/) | Convert density from lbft3 to lbgal. |
+| 217 | [`conv-dens-lbgal-to-gcm3`](tools/conv-dens-lbgal-to-gcm3/) | Convert density from lbgal to gcm3. |
+| 218 | [`conv-dens-lbgal-to-kgl`](tools/conv-dens-lbgal-to-kgl/) | Convert density from lbgal to kgL. |
+| 219 | [`conv-dens-lbgal-to-kgm3`](tools/conv-dens-lbgal-to-kgm3/) | Convert density from lbgal to kgm3. |
+| 220 | [`conv-dens-lbgal-to-lbft3`](tools/conv-dens-lbgal-to-lbft3/) | Convert density from lbgal to lbft3. |
+| 221 | [`conv-energy-btu-to-cal`](tools/conv-energy-btu-to-cal/) | Convert energy from btu to cal. |
+| 222 | [`conv-energy-btu-to-j`](tools/conv-energy-btu-to-j/) | Convert energy from btu to j. |
+| 223 | [`conv-energy-btu-to-kcal`](tools/conv-energy-btu-to-kcal/) | Convert energy from btu to kcal. |
+| 224 | [`conv-energy-btu-to-kj`](tools/conv-energy-btu-to-kj/) | Convert energy from btu to kj. |
+| 225 | [`conv-energy-btu-to-kwh`](tools/conv-energy-btu-to-kwh/) | Convert energy from btu to kwh. |
+| 226 | [`conv-energy-btu-to-mj`](tools/conv-energy-btu-to-mj/) | Convert energy from btu to mj. |
+| 227 | [`conv-energy-btu-to-wh`](tools/conv-energy-btu-to-wh/) | Convert energy from btu to wh. |
+| 228 | [`conv-energy-cal-to-btu`](tools/conv-energy-cal-to-btu/) | Convert energy from cal to btu. |
+| 229 | [`conv-energy-cal-to-j`](tools/conv-energy-cal-to-j/) | Convert energy from cal to j. |
+| 230 | [`conv-energy-cal-to-kcal`](tools/conv-energy-cal-to-kcal/) | Convert energy from cal to kcal. |
+| 231 | [`conv-energy-cal-to-kj`](tools/conv-energy-cal-to-kj/) | Convert energy from cal to kj. |
+| 232 | [`conv-energy-cal-to-kwh`](tools/conv-energy-cal-to-kwh/) | Convert energy from cal to kwh. |
+| 233 | [`conv-energy-cal-to-mj`](tools/conv-energy-cal-to-mj/) | Convert energy from cal to mj. |
+| 234 | [`conv-energy-cal-to-wh`](tools/conv-energy-cal-to-wh/) | Convert energy from cal to wh. |
+| 235 | [`conv-energy-j-to-btu`](tools/conv-energy-j-to-btu/) | Convert energy from j to btu. |
+| 236 | [`conv-energy-j-to-cal`](tools/conv-energy-j-to-cal/) | Convert energy from j to cal. |
+| 237 | [`conv-energy-j-to-kcal`](tools/conv-energy-j-to-kcal/) | Convert energy from j to kcal. |
+| 238 | [`conv-energy-j-to-kj`](tools/conv-energy-j-to-kj/) | Convert energy from j to kj. |
+| 239 | [`conv-energy-j-to-kwh`](tools/conv-energy-j-to-kwh/) | Convert energy from j to kwh. |
+| 240 | [`conv-energy-j-to-mj`](tools/conv-energy-j-to-mj/) | Convert energy from j to mj. |
+| 241 | [`conv-energy-j-to-wh`](tools/conv-energy-j-to-wh/) | Convert energy from j to wh. |
+| 242 | [`conv-energy-kcal-to-btu`](tools/conv-energy-kcal-to-btu/) | Convert energy from kcal to btu. |
+| 243 | [`conv-energy-kcal-to-cal`](tools/conv-energy-kcal-to-cal/) | Convert energy from kcal to cal. |
+| 244 | [`conv-energy-kcal-to-j`](tools/conv-energy-kcal-to-j/) | Convert energy from kcal to j. |
+| 245 | [`conv-energy-kcal-to-kj`](tools/conv-energy-kcal-to-kj/) | Convert energy from kcal to kj. |
+| 246 | [`conv-energy-kcal-to-kwh`](tools/conv-energy-kcal-to-kwh/) | Convert energy from kcal to kwh. |
+| 247 | [`conv-energy-kcal-to-mj`](tools/conv-energy-kcal-to-mj/) | Convert energy from kcal to mj. |
+| 248 | [`conv-energy-kcal-to-wh`](tools/conv-energy-kcal-to-wh/) | Convert energy from kcal to wh. |
+| 249 | [`conv-energy-kj-to-btu`](tools/conv-energy-kj-to-btu/) | Convert energy from kj to btu. |
+| 250 | [`conv-energy-kj-to-cal`](tools/conv-energy-kj-to-cal/) | Convert energy from kj to cal. |
+| 251 | [`conv-energy-kj-to-j`](tools/conv-energy-kj-to-j/) | Convert energy from kj to j. |
+| 252 | [`conv-energy-kj-to-kcal`](tools/conv-energy-kj-to-kcal/) | Convert energy from kj to kcal. |
+| 253 | [`conv-energy-kj-to-kwh`](tools/conv-energy-kj-to-kwh/) | Convert energy from kj to kwh. |
+| 254 | [`conv-energy-kj-to-mj`](tools/conv-energy-kj-to-mj/) | Convert energy from kj to mj. |
+| 255 | [`conv-energy-kj-to-wh`](tools/conv-energy-kj-to-wh/) | Convert energy from kj to wh. |
+| 256 | [`conv-energy-kwh-to-btu`](tools/conv-energy-kwh-to-btu/) | Convert energy from kwh to btu. |
+| 257 | [`conv-energy-kwh-to-cal`](tools/conv-energy-kwh-to-cal/) | Convert energy from kwh to cal. |
+| 258 | [`conv-energy-kwh-to-j`](tools/conv-energy-kwh-to-j/) | Convert energy from kwh to j. |
+| 259 | [`conv-energy-kwh-to-kcal`](tools/conv-energy-kwh-to-kcal/) | Convert energy from kwh to kcal. |
+| 260 | [`conv-energy-kwh-to-kj`](tools/conv-energy-kwh-to-kj/) | Convert energy from kwh to kj. |
+| 261 | [`conv-energy-kwh-to-mj`](tools/conv-energy-kwh-to-mj/) | Convert energy from kwh to mj. |
+| 262 | [`conv-energy-kwh-to-wh`](tools/conv-energy-kwh-to-wh/) | Convert energy from kwh to wh. |
+| 263 | [`conv-energy-mj-to-btu`](tools/conv-energy-mj-to-btu/) | Convert energy from mj to btu. |
+| 264 | [`conv-energy-mj-to-cal`](tools/conv-energy-mj-to-cal/) | Convert energy from mj to cal. |
+| 265 | [`conv-energy-mj-to-j`](tools/conv-energy-mj-to-j/) | Convert energy from mj to j. |
+| 266 | [`conv-energy-mj-to-kcal`](tools/conv-energy-mj-to-kcal/) | Convert energy from mj to kcal. |
+| 267 | [`conv-energy-mj-to-kj`](tools/conv-energy-mj-to-kj/) | Convert energy from mj to kj. |
+| 268 | [`conv-energy-mj-to-kwh`](tools/conv-energy-mj-to-kwh/) | Convert energy from mj to kwh. |
+| 269 | [`conv-energy-mj-to-wh`](tools/conv-energy-mj-to-wh/) | Convert energy from mj to wh. |
+| 270 | [`conv-energy-wh-to-btu`](tools/conv-energy-wh-to-btu/) | Convert energy from wh to btu. |
+| 271 | [`conv-energy-wh-to-cal`](tools/conv-energy-wh-to-cal/) | Convert energy from wh to cal. |
+| 272 | [`conv-energy-wh-to-j`](tools/conv-energy-wh-to-j/) | Convert energy from wh to j. |
+| 273 | [`conv-energy-wh-to-kcal`](tools/conv-energy-wh-to-kcal/) | Convert energy from wh to kcal. |
+| 274 | [`conv-energy-wh-to-kj`](tools/conv-energy-wh-to-kj/) | Convert energy from wh to kj. |
+| 275 | [`conv-energy-wh-to-kwh`](tools/conv-energy-wh-to-kwh/) | Convert energy from wh to kwh. |
+| 276 | [`conv-energy-wh-to-mj`](tools/conv-energy-wh-to-mj/) | Convert energy from wh to mj. |
+| 277 | [`conv-force-dyn-to-kgf`](tools/conv-force-dyn-to-kgf/) | Convert force from dyn to kgf. |
+| 278 | [`conv-force-dyn-to-kn`](tools/conv-force-dyn-to-kn/) | Convert force from dyn to kn. |
+| 279 | [`conv-force-dyn-to-lbf`](tools/conv-force-dyn-to-lbf/) | Convert force from dyn to lbf. |
+| 280 | [`conv-force-dyn-to-n`](tools/conv-force-dyn-to-n/) | Convert force from dyn to n. |
+| 281 | [`conv-force-kgf-to-dyn`](tools/conv-force-kgf-to-dyn/) | Convert force from kgf to dyn. |
+| 282 | [`conv-force-kgf-to-kn`](tools/conv-force-kgf-to-kn/) | Convert force from kgf to kn. |
+| 283 | [`conv-force-kgf-to-lbf`](tools/conv-force-kgf-to-lbf/) | Convert force from kgf to lbf. |
+| 284 | [`conv-force-kgf-to-n`](tools/conv-force-kgf-to-n/) | Convert force from kgf to n. |
+| 285 | [`conv-force-kn-to-dyn`](tools/conv-force-kn-to-dyn/) | Convert force from kn to dyn. |
+| 286 | [`conv-force-kn-to-kgf`](tools/conv-force-kn-to-kgf/) | Convert force from kn to kgf. |
+| 287 | [`conv-force-kn-to-lbf`](tools/conv-force-kn-to-lbf/) | Convert force from kn to lbf. |
+| 288 | [`conv-force-kn-to-n`](tools/conv-force-kn-to-n/) | Convert force from kn to n. |
+| 289 | [`conv-force-lbf-to-dyn`](tools/conv-force-lbf-to-dyn/) | Convert force from lbf to dyn. |
+| 290 | [`conv-force-lbf-to-kgf`](tools/conv-force-lbf-to-kgf/) | Convert force from lbf to kgf. |
+| 291 | [`conv-force-lbf-to-kn`](tools/conv-force-lbf-to-kn/) | Convert force from lbf to kn. |
+| 292 | [`conv-force-lbf-to-n`](tools/conv-force-lbf-to-n/) | Convert force from lbf to n. |
+| 293 | [`conv-force-n-to-dyn`](tools/conv-force-n-to-dyn/) | Convert force from n to dyn. |
+| 294 | [`conv-force-n-to-kgf`](tools/conv-force-n-to-kgf/) | Convert force from n to kgf. |
+| 295 | [`conv-force-n-to-kn`](tools/conv-force-n-to-kn/) | Convert force from n to kn. |
+| 296 | [`conv-force-n-to-lbf`](tools/conv-force-n-to-lbf/) | Convert force from n to lbf. |
+| 297 | [`conv-freq-ghz-to-hz`](tools/conv-freq-ghz-to-hz/) | Convert frequency from ghz to hz. |
+| 298 | [`conv-freq-ghz-to-khz`](tools/conv-freq-ghz-to-khz/) | Convert frequency from ghz to khz. |
+| 299 | [`conv-freq-ghz-to-mhz`](tools/conv-freq-ghz-to-mhz/) | Convert frequency from ghz to mhz. |
+| 300 | [`conv-freq-ghz-to-rpm`](tools/conv-freq-ghz-to-rpm/) | Convert frequency from ghz to rpm. |
+| 301 | [`conv-freq-hz-to-ghz`](tools/conv-freq-hz-to-ghz/) | Convert frequency from hz to ghz. |
+| 302 | [`conv-freq-hz-to-khz`](tools/conv-freq-hz-to-khz/) | Convert frequency from hz to khz. |
+| 303 | [`conv-freq-hz-to-mhz`](tools/conv-freq-hz-to-mhz/) | Convert frequency from hz to mhz. |
+| 304 | [`conv-freq-hz-to-rpm`](tools/conv-freq-hz-to-rpm/) | Convert frequency from hz to rpm. |
+| 305 | [`conv-freq-khz-to-ghz`](tools/conv-freq-khz-to-ghz/) | Convert frequency from khz to ghz. |
+| 306 | [`conv-freq-khz-to-hz`](tools/conv-freq-khz-to-hz/) | Convert frequency from khz to hz. |
+| 307 | [`conv-freq-khz-to-mhz`](tools/conv-freq-khz-to-mhz/) | Convert frequency from khz to mhz. |
+| 308 | [`conv-freq-khz-to-rpm`](tools/conv-freq-khz-to-rpm/) | Convert frequency from khz to rpm. |
+| 309 | [`conv-freq-mhz-to-ghz`](tools/conv-freq-mhz-to-ghz/) | Convert frequency from mhz to ghz. |
+| 310 | [`conv-freq-mhz-to-hz`](tools/conv-freq-mhz-to-hz/) | Convert frequency from mhz to hz. |
+| 311 | [`conv-freq-mhz-to-khz`](tools/conv-freq-mhz-to-khz/) | Convert frequency from mhz to khz. |
+| 312 | [`conv-freq-mhz-to-rpm`](tools/conv-freq-mhz-to-rpm/) | Convert frequency from mhz to rpm. |
+| 313 | [`conv-freq-rpm-to-ghz`](tools/conv-freq-rpm-to-ghz/) | Convert frequency from rpm to ghz. |
+| 314 | [`conv-freq-rpm-to-hz`](tools/conv-freq-rpm-to-hz/) | Convert frequency from rpm to hz. |
+| 315 | [`conv-freq-rpm-to-khz`](tools/conv-freq-rpm-to-khz/) | Convert frequency from rpm to khz. |
+| 316 | [`conv-freq-rpm-to-mhz`](tools/conv-freq-rpm-to-mhz/) | Convert frequency from rpm to mhz. |
+| 317 | [`conv-illum-fc-to-lux`](tools/conv-illum-fc-to-lux/) | Convert illuminance from fc to lux. |
+| 318 | [`conv-illum-fc-to-nox`](tools/conv-illum-fc-to-nox/) | Convert illuminance from fc to nox. |
+| 319 | [`conv-illum-fc-to-phot`](tools/conv-illum-fc-to-phot/) | Convert illuminance from fc to phot. |
+| 320 | [`conv-illum-lux-to-fc`](tools/conv-illum-lux-to-fc/) | Convert illuminance from lux to fc. |
+| 321 | [`conv-illum-lux-to-nox`](tools/conv-illum-lux-to-nox/) | Convert illuminance from lux to nox. |
+| 322 | [`conv-illum-lux-to-phot`](tools/conv-illum-lux-to-phot/) | Convert illuminance from lux to phot. |
+| 323 | [`conv-illum-nox-to-fc`](tools/conv-illum-nox-to-fc/) | Convert illuminance from nox to fc. |
+| 324 | [`conv-illum-nox-to-lux`](tools/conv-illum-nox-to-lux/) | Convert illuminance from nox to lux. |
+| 325 | [`conv-illum-nox-to-phot`](tools/conv-illum-nox-to-phot/) | Convert illuminance from nox to phot. |
+| 326 | [`conv-illum-phot-to-fc`](tools/conv-illum-phot-to-fc/) | Convert illuminance from phot to fc. |
+| 327 | [`conv-illum-phot-to-lux`](tools/conv-illum-phot-to-lux/) | Convert illuminance from phot to lux. |
+| 328 | [`conv-illum-phot-to-nox`](tools/conv-illum-phot-to-nox/) | Convert illuminance from phot to nox. |
+| 329 | [`conv-len-cm-to-ft`](tools/conv-len-cm-to-ft/) | Convert length from cm to ft. |
+| 330 | [`conv-len-cm-to-inch`](tools/conv-len-cm-to-inch/) | Convert length from cm to inch. |
+| 331 | [`conv-len-cm-to-km`](tools/conv-len-cm-to-km/) | Convert length from cm to km. |
+| 332 | [`conv-len-cm-to-m`](tools/conv-len-cm-to-m/) | Convert length from cm to m. |
+| 333 | [`conv-len-cm-to-mi`](tools/conv-len-cm-to-mi/) | Convert length from cm to mi. |
+| 334 | [`conv-len-cm-to-mm`](tools/conv-len-cm-to-mm/) | Convert length from cm to mm. |
+| 335 | [`conv-len-cm-to-nmi`](tools/conv-len-cm-to-nmi/) | Convert length from cm to nmi. |
+| 336 | [`conv-len-cm-to-yd`](tools/conv-len-cm-to-yd/) | Convert length from cm to yd. |
+| 337 | [`conv-len-ft-to-cm`](tools/conv-len-ft-to-cm/) | Convert length from ft to cm. |
+| 338 | [`conv-len-ft-to-inch`](tools/conv-len-ft-to-inch/) | Convert length from ft to inch. |
+| 339 | [`conv-len-ft-to-km`](tools/conv-len-ft-to-km/) | Convert length from ft to km. |
+| 340 | [`conv-len-ft-to-m`](tools/conv-len-ft-to-m/) | Convert length from ft to m. |
+| 341 | [`conv-len-ft-to-mi`](tools/conv-len-ft-to-mi/) | Convert length from ft to mi. |
+| 342 | [`conv-len-ft-to-mm`](tools/conv-len-ft-to-mm/) | Convert length from ft to mm. |
+| 343 | [`conv-len-ft-to-nmi`](tools/conv-len-ft-to-nmi/) | Convert length from ft to nmi. |
+| 344 | [`conv-len-ft-to-yd`](tools/conv-len-ft-to-yd/) | Convert length from ft to yd. |
+| 345 | [`conv-len-inch-to-cm`](tools/conv-len-inch-to-cm/) | Convert length from inch to cm. |
+| 346 | [`conv-len-inch-to-ft`](tools/conv-len-inch-to-ft/) | Convert length from inch to ft. |
+| 347 | [`conv-len-inch-to-km`](tools/conv-len-inch-to-km/) | Convert length from inch to km. |
+| 348 | [`conv-len-inch-to-m`](tools/conv-len-inch-to-m/) | Convert length from inch to m. |
+| 349 | [`conv-len-inch-to-mi`](tools/conv-len-inch-to-mi/) | Convert length from inch to mi. |
+| 350 | [`conv-len-inch-to-mm`](tools/conv-len-inch-to-mm/) | Convert length from inch to mm. |
+| 351 | [`conv-len-inch-to-nmi`](tools/conv-len-inch-to-nmi/) | Convert length from inch to nmi. |
+| 352 | [`conv-len-inch-to-yd`](tools/conv-len-inch-to-yd/) | Convert length from inch to yd. |
+| 353 | [`conv-len-km-to-cm`](tools/conv-len-km-to-cm/) | Convert length from km to cm. |
+| 354 | [`conv-len-km-to-ft`](tools/conv-len-km-to-ft/) | Convert length from km to ft. |
+| 355 | [`conv-len-km-to-inch`](tools/conv-len-km-to-inch/) | Convert length from km to inch. |
+| 356 | [`conv-len-km-to-m`](tools/conv-len-km-to-m/) | Convert length from km to m. |
+| 357 | [`conv-len-km-to-mi`](tools/conv-len-km-to-mi/) | Convert length from km to mi. |
+| 358 | [`conv-len-km-to-mm`](tools/conv-len-km-to-mm/) | Convert length from km to mm. |
+| 359 | [`conv-len-km-to-nmi`](tools/conv-len-km-to-nmi/) | Convert length from km to nmi. |
+| 360 | [`conv-len-km-to-yd`](tools/conv-len-km-to-yd/) | Convert length from km to yd. |
+| 361 | [`conv-len-m-to-cm`](tools/conv-len-m-to-cm/) | Convert length from m to cm. |
+| 362 | [`conv-len-m-to-ft`](tools/conv-len-m-to-ft/) | Convert length from m to ft. |
+| 363 | [`conv-len-m-to-inch`](tools/conv-len-m-to-inch/) | Convert length from m to inch. |
+| 364 | [`conv-len-m-to-km`](tools/conv-len-m-to-km/) | Convert length from m to km. |
+| 365 | [`conv-len-m-to-mi`](tools/conv-len-m-to-mi/) | Convert length from m to mi. |
+| 366 | [`conv-len-m-to-mm`](tools/conv-len-m-to-mm/) | Convert length from m to mm. |
+| 367 | [`conv-len-m-to-nmi`](tools/conv-len-m-to-nmi/) | Convert length from m to nmi. |
+| 368 | [`conv-len-m-to-yd`](tools/conv-len-m-to-yd/) | Convert length from m to yd. |
+| 369 | [`conv-len-mi-to-cm`](tools/conv-len-mi-to-cm/) | Convert length from mi to cm. |
+| 370 | [`conv-len-mi-to-ft`](tools/conv-len-mi-to-ft/) | Convert length from mi to ft. |
+| 371 | [`conv-len-mi-to-inch`](tools/conv-len-mi-to-inch/) | Convert length from mi to inch. |
+| 372 | [`conv-len-mi-to-km`](tools/conv-len-mi-to-km/) | Convert length from mi to km. |
+| 373 | [`conv-len-mi-to-m`](tools/conv-len-mi-to-m/) | Convert length from mi to m. |
+| 374 | [`conv-len-mi-to-mm`](tools/conv-len-mi-to-mm/) | Convert length from mi to mm. |
+| 375 | [`conv-len-mi-to-nmi`](tools/conv-len-mi-to-nmi/) | Convert length from mi to nmi. |
+| 376 | [`conv-len-mi-to-yd`](tools/conv-len-mi-to-yd/) | Convert length from mi to yd. |
+| 377 | [`conv-len-mm-to-cm`](tools/conv-len-mm-to-cm/) | Convert length from mm to cm. |
+| 378 | [`conv-len-mm-to-ft`](tools/conv-len-mm-to-ft/) | Convert length from mm to ft. |
+| 379 | [`conv-len-mm-to-inch`](tools/conv-len-mm-to-inch/) | Convert length from mm to inch. |
+| 380 | [`conv-len-mm-to-km`](tools/conv-len-mm-to-km/) | Convert length from mm to km. |
+| 381 | [`conv-len-mm-to-m`](tools/conv-len-mm-to-m/) | Convert length from mm to m. |
+| 382 | [`conv-len-mm-to-mi`](tools/conv-len-mm-to-mi/) | Convert length from mm to mi. |
+| 383 | [`conv-len-mm-to-nmi`](tools/conv-len-mm-to-nmi/) | Convert length from mm to nmi. |
+| 384 | [`conv-len-mm-to-yd`](tools/conv-len-mm-to-yd/) | Convert length from mm to yd. |
+| 385 | [`conv-len-nmi-to-cm`](tools/conv-len-nmi-to-cm/) | Convert length from nmi to cm. |
+| 386 | [`conv-len-nmi-to-ft`](tools/conv-len-nmi-to-ft/) | Convert length from nmi to ft. |
+| 387 | [`conv-len-nmi-to-inch`](tools/conv-len-nmi-to-inch/) | Convert length from nmi to inch. |
+| 388 | [`conv-len-nmi-to-km`](tools/conv-len-nmi-to-km/) | Convert length from nmi to km. |
+| 389 | [`conv-len-nmi-to-m`](tools/conv-len-nmi-to-m/) | Convert length from nmi to m. |
+| 390 | [`conv-len-nmi-to-mi`](tools/conv-len-nmi-to-mi/) | Convert length from nmi to mi. |
+| 391 | [`conv-len-nmi-to-mm`](tools/conv-len-nmi-to-mm/) | Convert length from nmi to mm. |
+| 392 | [`conv-len-nmi-to-yd`](tools/conv-len-nmi-to-yd/) | Convert length from nmi to yd. |
+| 393 | [`conv-len-yd-to-cm`](tools/conv-len-yd-to-cm/) | Convert length from yd to cm. |
+| 394 | [`conv-len-yd-to-ft`](tools/conv-len-yd-to-ft/) | Convert length from yd to ft. |
+| 395 | [`conv-len-yd-to-inch`](tools/conv-len-yd-to-inch/) | Convert length from yd to inch. |
+| 396 | [`conv-len-yd-to-km`](tools/conv-len-yd-to-km/) | Convert length from yd to km. |
+| 397 | [`conv-len-yd-to-m`](tools/conv-len-yd-to-m/) | Convert length from yd to m. |
+| 398 | [`conv-len-yd-to-mi`](tools/conv-len-yd-to-mi/) | Convert length from yd to mi. |
+| 399 | [`conv-len-yd-to-mm`](tools/conv-len-yd-to-mm/) | Convert length from yd to mm. |
+| 400 | [`conv-len-yd-to-nmi`](tools/conv-len-yd-to-nmi/) | Convert length from yd to nmi. |
+| 401 | [`conv-mass-g-to-kg`](tools/conv-mass-g-to-kg/) | Convert mass from g to kg. |
+| 402 | [`conv-mass-g-to-lb`](tools/conv-mass-g-to-lb/) | Convert mass from g to lb. |
+| 403 | [`conv-mass-g-to-mg`](tools/conv-mass-g-to-mg/) | Convert mass from g to mg. |
+| 404 | [`conv-mass-g-to-oz`](tools/conv-mass-g-to-oz/) | Convert mass from g to oz. |
+| 405 | [`conv-mass-g-to-st`](tools/conv-mass-g-to-st/) | Convert mass from g to st. |
+| 406 | [`conv-mass-g-to-tonne`](tools/conv-mass-g-to-tonne/) | Convert mass from g to tonne. |
+| 407 | [`conv-mass-kg-to-g`](tools/conv-mass-kg-to-g/) | Convert mass from kg to g. |
+| 408 | [`conv-mass-kg-to-lb`](tools/conv-mass-kg-to-lb/) | Convert mass from kg to lb. |
+| 409 | [`conv-mass-kg-to-mg`](tools/conv-mass-kg-to-mg/) | Convert mass from kg to mg. |
+| 410 | [`conv-mass-kg-to-oz`](tools/conv-mass-kg-to-oz/) | Convert mass from kg to oz. |
+| 411 | [`conv-mass-kg-to-st`](tools/conv-mass-kg-to-st/) | Convert mass from kg to st. |
+| 412 | [`conv-mass-kg-to-tonne`](tools/conv-mass-kg-to-tonne/) | Convert mass from kg to tonne. |
+| 413 | [`conv-mass-lb-to-g`](tools/conv-mass-lb-to-g/) | Convert mass from lb to g. |
+| 414 | [`conv-mass-lb-to-kg`](tools/conv-mass-lb-to-kg/) | Convert mass from lb to kg. |
+| 415 | [`conv-mass-lb-to-mg`](tools/conv-mass-lb-to-mg/) | Convert mass from lb to mg. |
+| 416 | [`conv-mass-lb-to-oz`](tools/conv-mass-lb-to-oz/) | Convert mass from lb to oz. |
+| 417 | [`conv-mass-lb-to-st`](tools/conv-mass-lb-to-st/) | Convert mass from lb to st. |
+| 418 | [`conv-mass-lb-to-tonne`](tools/conv-mass-lb-to-tonne/) | Convert mass from lb to tonne. |
+| 419 | [`conv-mass-mg-to-g`](tools/conv-mass-mg-to-g/) | Convert mass from mg to g. |
+| 420 | [`conv-mass-mg-to-kg`](tools/conv-mass-mg-to-kg/) | Convert mass from mg to kg. |
+| 421 | [`conv-mass-mg-to-lb`](tools/conv-mass-mg-to-lb/) | Convert mass from mg to lb. |
+| 422 | [`conv-mass-mg-to-oz`](tools/conv-mass-mg-to-oz/) | Convert mass from mg to oz. |
+| 423 | [`conv-mass-mg-to-st`](tools/conv-mass-mg-to-st/) | Convert mass from mg to st. |
+| 424 | [`conv-mass-mg-to-tonne`](tools/conv-mass-mg-to-tonne/) | Convert mass from mg to tonne. |
+| 425 | [`conv-mass-oz-to-g`](tools/conv-mass-oz-to-g/) | Convert mass from oz to g. |
+| 426 | [`conv-mass-oz-to-kg`](tools/conv-mass-oz-to-kg/) | Convert mass from oz to kg. |
+| 427 | [`conv-mass-oz-to-lb`](tools/conv-mass-oz-to-lb/) | Convert mass from oz to lb. |
+| 428 | [`conv-mass-oz-to-mg`](tools/conv-mass-oz-to-mg/) | Convert mass from oz to mg. |
+| 429 | [`conv-mass-oz-to-st`](tools/conv-mass-oz-to-st/) | Convert mass from oz to st. |
+| 430 | [`conv-mass-oz-to-tonne`](tools/conv-mass-oz-to-tonne/) | Convert mass from oz to tonne. |
+| 431 | [`conv-mass-st-to-g`](tools/conv-mass-st-to-g/) | Convert mass from st to g. |
+| 432 | [`conv-mass-st-to-kg`](tools/conv-mass-st-to-kg/) | Convert mass from st to kg. |
+| 433 | [`conv-mass-st-to-lb`](tools/conv-mass-st-to-lb/) | Convert mass from st to lb. |
+| 434 | [`conv-mass-st-to-mg`](tools/conv-mass-st-to-mg/) | Convert mass from st to mg. |
+| 435 | [`conv-mass-st-to-oz`](tools/conv-mass-st-to-oz/) | Convert mass from st to oz. |
+| 436 | [`countdown-timer`](tools/countdown-timer/) | Simple terminal countdown timer in seconds. |
+| 437 | [`csv-stats`](tools/csv-stats/) | Show row/column count and missing-value statistics for a CSV file. |
+| 438 | [`csv-to-json`](tools/csv-to-json/) | Convert a CSV file or stdin into formatted JSON. |
+| 439 | [`data-size-converter`](tools/data-size-converter/) | Convert digital storage units (B, KB, MB, GB, TB, KiB, MiB, GiB, TiB). |
+| 440 | [`days-between`](tools/days-between/) | Calculate exact days, weeks, and business days between two ISO dates. |
+| 441 | [`dice-roller`](tools/dice-roller/) | Roll tabletop RPG dice using standard NdM+K notation. |
+| 442 | [`distance-2d-3d`](tools/distance-2d-3d/) | Compute Euclidean distance between two 2D or 3D points. |
+| 443 | [`dnd-stat-roller`](tools/dnd-stat-roller/) | Roll a set of 6 D&D 5e ability scores using 4d6 drop lowest. |
+| 444 | [`duration-formatter`](tools/duration-formatter/) | Convert seconds into human-readable duration (d, h, m, s). |
+| 445 | [`energy-converter`](tools/energy-converter/) | Convert energy between J, kJ, cal, kcal, Wh, and kWh. |
+| 446 | [`env-parser`](tools/env-parser/) | Parse a .env file and output key-value pairs as JSON. |
+| 447 | [`factorial-comb-perm`](tools/factorial-comb-perm/) | Compute factorial, combinations nCr, and permutations nPr. |
+| 448 | [`fantasy-name-gen`](tools/fantasy-name-gen/) | Generate random fantasy character names for RPG campaigns. |
+| 449 | [`fibonacci-cli`](tools/fibonacci-cli/) | Generate Fibonacci numbers or get the Nth Fibonacci term. |
+| 450 | [`file-tree-printer`](tools/file-tree-printer/) | Print a clean ASCII directory tree up to a specified depth. |
+| 451 | [`fraction-reducer`](tools/fraction-reducer/) | Simplify a fraction or perform exact rational arithmetic. |
+| 452 | [`gcd-lcm`](tools/gcd-lcm/) | Calculate GCD and LCM for two or more integers. |
+| 453 | [`hangman-cli`](tools/hangman-cli/) | Classic terminal Hangman word guessing game. |
+| 454 | [`hash-tool`](tools/hash-tool/) | Compute MD5, SHA-1, SHA-256, or SHA-512 hash of text or a file. |
+| 455 | [`hex-encoder`](tools/hex-encoder/) | Encode UTF-8 text to hexadecimal or decode hex back to text. |
+| 456 | [`html-escaper`](tools/html-escaper/) | Escape or unescape HTML entities in text. |
+| 457 | [`http-status-lookup`](tools/http-status-lookup/) | Look up standard HTTP status codes and their meanings. |
+| 458 | [`ini-to-json`](tools/ini-to-json/) | Convert an INI config file into JSON. |
+| 459 | [`initiative-tracker`](tools/initiative-tracker/) | Sort RPG combatants by rolled or provided initiative values. |
+| 460 | [`ip-info-calc`](tools/ip-info-calc/) | Inspect an IPv4 CIDR network (network, broadcast, netmask, host count). |
+| 461 | [`json-flattener`](tools/json-flattener/) | Flatten nested JSON objects into dot-separated keys. |
+| 462 | [`json-pretty`](tools/json-pretty/) | Pretty-print, validate, or minify JSON from a file or stdin. |
+| 463 | [`json-to-csv`](tools/json-to-csv/) | Convert a JSON array of objects to CSV output. |
+| 464 | [`jwt-decoder`](tools/jwt-decoder/) | Decode header and payload of a JWT token without verifying signature. |
+| 465 | [`leap-year-check`](tools/leap-year-check/) | Check whether one or more years are leap years. |
+| 466 | [`length-converter`](tools/length-converter/) | Convert lengths between mm, cm, m, km, in, ft, yd, and mi. |
+| 467 | [`line-sorter`](tools/line-sorter/) | Sort lines alphabetically, numerically, by length, or randomly. |
+| 468 | [`linear-regression`](tools/linear-regression/) | Fit simple linear regression (y = mx + b) from x,y pairs. |
+| 469 | [`loan-emi-calc`](tools/loan-emi-calc/) | Calculate monthly loan payment (EMI), total payment, and total interest. |
+| 470 | [`loot-generator`](tools/loot-generator/) | Generate random RPG treasure chests and magical items. |
+| 471 | [`lorem-gen`](tools/lorem-gen/) | Generate placeholder Lorem Ipsum paragraphs or sentences. |
+| 472 | [`magic-8ball`](tools/magic-8ball/) | Ask a question and receive a classic Magic 8-Ball answer. |
+| 473 | [`matrix-ops`](tools/matrix-ops/) | Perform basic JSON matrix operations (add, multiply, transpose). |
+| 474 | [`md-table-gen`](tools/md-table-gen/) | Convert CSV input into a formatted Markdown table. |
+| 475 | [`md-toc-gen`](tools/md-toc-gen/) | Generate a Markdown Table of Contents from heading lines. |
+| 476 | [`morse-translator`](tools/morse-translator/) | Encode text to Morse code or decode Morse code back to text. |
+| 477 | [`number-guess-game`](tools/number-guess-game/) | Interactive terminal number guessing game with difficulty levels. |
+| 478 | [`ohms-law`](tools/ohms-law/) | Calculate voltage, current, resistance, and power using Ohm's Law. |
+| 479 | [`palindrome-checker`](tools/palindrome-checker/) | Check if a word or sentence is a palindrome (ignoring punctuation and case). |
+| 480 | [`pangram-checker`](tools/pangram-checker/) | Check if a sentence contains every letter of the English alphabet. |
+| 481 | [`password-gen`](tools/password-gen/) | Generate cryptographically strong random passwords. |
+| 482 | [`pomodoro-plan`](tools/pomodoro-plan/) | Print a formatted Pomodoro focus/break schedule. |
+| 483 | [`pressure-converter`](tools/pressure-converter/) | Convert pressure between Pa, kPa, bar, psi, and atm. |
+| 484 | [`prime-checker`](tools/prime-checker/) | Check if an integer is prime and optionally list primes up to N. |
+| 485 | [`prime-factors`](tools/prime-factors/) | Compute the prime factorization of a positive integer. |
+| 486 | [`quadratic-solver`](tools/quadratic-solver/) | Solve quadratic equations ax^2 + bx + c = 0 (real and complex roots). |
+| 487 | [`query-string-parser`](tools/query-string-parser/) | Parse URL query strings into formatted JSON. |
+| 488 | [`random-picker`](tools/random-picker/) | Randomly pick one or more items from command-line arguments or stdin. |
+| 489 | [`regex-tester`](tools/regex-tester/) | Test a regular expression pattern against text or stdin. |
+| 490 | [`roman-numerals`](tools/roman-numerals/) | Convert integers to Roman numerals and vice versa. |
+| 491 | [`rot13-cipher`](tools/rot13-cipher/) | Encode or decode text using the ROT13 substitution cipher. |
+| 492 | [`rps-game`](tools/rps-game/) | Play Rock-Paper-Scissors against the computer. |
+| 493 | [`semver-bump`](tools/semver-bump/) | Bump a semantic version string (major, minor, or patch). |
+| 494 | [`slugify-text`](tools/slugify-text/) | Convert arbitrary text into a URL-friendly slug. |
+| 495 | [`speed-converter`](tools/speed-converter/) | Convert speeds between m/s, km/h, mph, and knots. |
+| 496 | [`stats-summary`](tools/stats-summary/) | Compute count, min, max, mean, median, and stdev for numeric inputs. |
+| 497 | [`story-prompt-gen`](tools/story-prompt-gen/) | Generate random creative writing or RPG plot prompts. |
+| 498 | [`tab-space-converter`](tools/tab-space-converter/) | Convert tabs to spaces or spaces to tabs in text. |
+| 499 | [`tarot-drawer`](tools/tarot-drawer/) | Draw 1 or 3 Major Arcana tarot cards with upright/reversed meanings. |
+| 500 | [`temp-converter`](tools/temp-converter/) | Convert temperatures between Celsius, Fahrenheit, and Kelvin. |
+| 501 | [`text-deduper`](tools/text-deduper/) | Remove duplicate lines from a file or stdin while preserving order. |
+| 502 | [`text-diff-cli`](tools/text-diff-cli/) | Display a unified diff between two text files. |
+| 503 | [`text-reverser`](tools/text-reverser/) | Reverse text by characters, words, or lines. |
+| 504 | [`text-wrapper`](tools/text-wrapper/) | Wrap paragraphs to a specified maximum column width. |
+| 505 | [`tictactoe-cli`](tools/tictactoe-cli/) | Interactive 2-player Tic-Tac-Toe game in the terminal. |
+| 506 | [`timestamp-converter`](tools/timestamp-converter/) | Convert between Unix epoch timestamps and ISO 8601 UTC strings. |
+| 507 | [`timezone-offset`](tools/timezone-offset/) | Convert a UTC HH:MM time to another UTC hour offset. |
+| 508 | [`tip-splitter`](tools/tip-splitter/) | Split a restaurant bill with tip percentage among people. |
+| 509 | [`token-gen`](tools/token-gen/) | Generate URL-safe or hex random tokens using secrets. |
+| 510 | [`triangle-solver`](tools/triangle-solver/) | Compute triangle area, perimeter, and angles from three side lengths. |
+| 511 | [`url-encoder`](tools/url-encoder/) | URL-encode or URL-decode strings using urllib.parse. |
+| 512 | [`uuid-gen`](tools/uuid-gen/) | Generate one or more UUIDv4 identifiers. |
+| 513 | [`volume-converter`](tools/volume-converter/) | Convert liquid volume between ml, l, tsp, tbsp, cup, and gal. |
+| 514 | [`vowel-consonant-count`](tools/vowel-consonant-count/) | Count vowels, consonants, digits, and punctuation in text. |
+| 515 | [`weight-converter`](tools/weight-converter/) | Convert weights between mg, g, kg, t, oz, and lb. |
+| 516 | [`word-counter`](tools/word-counter/) | Count lines, words, characters, and reading time of text or files. |
+| 517 | [`word-frequency`](tools/word-frequency/) | Show the most frequent words in text or a file. |
